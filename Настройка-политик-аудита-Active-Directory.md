@@ -6,7 +6,7 @@
 ***
 Заходим в Group Policy Management Console (можно найти в Administrator Tools)
 
-![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_01.png)
+![](https://raw.githubusercontent.com/makves-ru/makves/master/_wiki/_img/Ad_Auditing/01_01.png)
  
 Далее ищем Default Domain Controllers Policy и нажимаем изменить (Edit).
 
