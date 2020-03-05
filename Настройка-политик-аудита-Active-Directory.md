@@ -6,46 +6,46 @@
 ***
 Заходим в Group Policy Management Console (можно найти в Administrator Tools)
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_01.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_01.png)
  
 Далее ищем Default Domain Controllers Policy и нажимаем изменить (Edit).
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/0_0.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/0_0.png)
 
 Далее:
 Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Audit Policy 
 ищем Audit Account Management.
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_02.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_02.png)
 
 Ставим галочки Define, Success
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_03.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_03.png)
 
 Далее ищем Audit directory services access и по аналогии ставим галочки Define, Success.
 
 В дереве переходим на позицию  User Rights Assignment.
 (Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > User Rights Assignment)
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_04.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_04.png)
 
  и ищем Manage auditing and secutiry log . Ставим Define И выбираем нужные пользователя или группу (Add User/Group (Default = Administrator))
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_05.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_05.png)
 
 ## 2. Включение аудита объектов AD
 ***
 Запустите Active Directory Users and Coputers из Administrator Tools 
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_07.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_07.png)
 
 Убеждаемся что во вкладке вид стоит галочка advaced feutures
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_09.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_09.png)
 
 Кликаем Domain правой кнопкой мыши и выбираем Properties 
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_08.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_08.png)
 
 Заходим во вкладку Secutiry и нажимаем кнопку Advanced, там выбираем вкладку Auditing
 Выбрать «Everyone» Убедитесь, что следующие пункты отключены:
@@ -57,7 +57,7 @@ Read permissions
  
 Выберите «Apply these auditing entries to objects and/or containers within this container only»
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_10.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_10.png)
 
 Далее ОК, ОК, ОК :)
 
@@ -66,19 +66,19 @@ Read permissions
 Теперь следует вернуться в Group Policy Management Console и нажать Edit на Default Domain Controllers Policy)
 Найти в дереве event log (Computer configuration > Policies > Windows Settings > Security Settings > Local Policies > Event Log)
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_12.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_12.png)
 
 Выбрать пункт Maximum security log size поставить галку Define указать максимальное объем лога 130048 
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_11.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_11.png)
 
 По аналогии для Retain security log Ставим Define и указываем количество дней 14 жмем ОК.
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_13.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_13.png)
 
 И для Retention method for security log ставим Define и указываем параметр Overwrite events as needed. Жмем ОК.
 
-![](https://github.com/makves-ru/makves/blob/master/_wiki/_img/Ad_Auditing/01_14.png)
+![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/Ad_Auditing/01_14.png)
 
 * Важно! Проверьте доступное дисковое пространство
 
