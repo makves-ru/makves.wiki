@@ -18,7 +18,11 @@ NotPresent - значит не установлено.
 ````
 Get-WindowsCapability -Name RSAT* -Online | Add-WindowsCapability –Online
 ````
-Для установки RSAT на Windows 10 версий 1809 и выше:
+Для работы скриптов платформы Makves этого будет достаточно.
+
+***
+### Для ручной установки RSAT на Windows 10 версий 1809 и выше:
+
 Перейдите в окно параметры Windows 
 
 ![](https://github.com/makves-ru/makves/raw/master/_wiki/_img/rsat/06_02.png)
