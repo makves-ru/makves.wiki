@@ -6,8 +6,7 @@
 
 Далее приведен пример включения ведения журнала аудита для почтовых ящиков всех пользователей в организации с помощью PowerShell
 ````
-Get-Mailbox -ResultSize Unlimited -Filter "RecipientTypeDetails -eq 'UserMailbox'" | Select 
-PrimarySmtpAddress | ForEach {Set-Mailbox -Identity $_.PrimarySmtpAddress -AuditEnabled $true}
+Get-Mailbox -ResultSize Unlimited -Filter "RecipientTypeDetails -eq 'UserMailbox'" | Select Identity | ForEach {Set-Mailbox -Identity $_.Identity -AuditEnabled $true}
 ````
 Для отключения пропишите 
 
