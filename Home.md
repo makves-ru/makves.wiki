@@ -11,3 +11,4 @@
 * [Установка RSAT](https://github.com/makves-ru/makves/wiki/RSAT-install)
 * [Установка и настройка Google Remote Desktop](https://github.com/makves-ru/makves/wiki/Google-Remote-Desktop-install)
 * [Запуск скриптов при старте рабочей станции с помощью групповой политики](https://github.com/makves-ru/makves/wiki/Run-the-powershell-script-with-group-policy)
+* [Быстрый старт сбора файлов](https://github.com/makves-ru/makves/wiki/How-to-explore-folders)
